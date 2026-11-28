@@ -1,6 +1,8 @@
 # Messenger Clone
 
-Welcome to the Messenger Clone repository! This project is a fully-functional messaging application built using Next.js, Prisma, MongoDB, NextAuth, and Pusher. It supports real-time messages, conversations, group chats, read receipts, and active status, making it a powerful and interactive messaging platform.
+> **Course/tutorial project.** Built while following a course or tutorial for learning and practice. This repository is not presented as an independently designed commercial product.
+
+A messaging learning project using Next.js, Prisma, MongoDB, NextAuth and Pusher. Its feature scope includes real-time messages, conversations, group chats, read receipts and active status.
 
 ## Table of Contents
 
@@ -14,7 +16,7 @@ Welcome to the Messenger Clone repository! This project is a fully-functional me
 
 ## Introduction
 
-The Messenger Clone is a modern messaging app built to provide a seamless and real-time communication experience. It is designed with scalability and performance in mind, making it suitable for personal projects, small teams, or as a starting point for building a larger messaging application.
+This project was built to practise authentication, data modelling and real-time messaging integrations. Production readiness, security and performance have not been independently validated.
 
 
 ## Features
@@ -24,7 +26,7 @@ The Messenger Clone is a modern messaging app built to provide a seamless and re
 - Group Chats: Create and participate in group chats with multiple participants.
 - Read Receipts: Know when your messages have been seen by other users.
 - Active Status: See if other users are currently active and online.
-- User Authentication: Secure user authentication powered by NextAuth.
+- User Authentication: User authentication using NextAuth.
 - MongoDB Database: Utilizes MongoDB as the database for storage.
 - Prisma ORM: Convenient and powerful ORM for database operations.
 - Pusher Integration: Real-time message updates using Pusher.
@@ -37,8 +39,8 @@ To get the Messenger Clone up and running on your local machine, follow these st
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/messenger-clone.git
-cd messenger-clone
+git clone https://github.com/prathibha97/Messanger-Clone.git
+cd Messanger-Clone
 ```
 2. Install the dependencies:
 
